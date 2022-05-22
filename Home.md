@@ -1,5 +1,17 @@
 Welcome to the intranet.neuro.polymtl.ca wiki!
 
+# Build website locally
+
+~~~
+# clone repos
+git clone https://github.com/neuropoly/neuro.polymtl.ca.git
+cd neuro.polymtl.ca
+make html
+# open local website
+open _build/html/README.html
+~~~
+
+
 # Admonitions
 
 Example:
