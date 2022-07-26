@@ -3,11 +3,17 @@ Welcome to the intranet.neuro.polymtl.ca wiki!
 # Build website locally
 
 ~~~
-# clone repos
+# Clone repo and move to it
 git clone https://github.com/neuropoly/neuro.polymtl.ca.git
 cd neuro.polymtl.ca
+
+# Install requirements
+pip install .[sphinx]
+
+# Build website
 make html
-# open local website
+
+# Open local website
 open _build/html/README.html
 ~~~
 
