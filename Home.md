@@ -13,6 +13,9 @@ pip install .[sphinx]
 # Build website
 make html
 
+# Force building (in case it says "nothing is out of date"):
+make clean html
+
 # Open local website
 open _build/html/README.html
 ~~~
