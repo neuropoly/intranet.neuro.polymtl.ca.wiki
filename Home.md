@@ -4,11 +4,11 @@ Welcome to the intranet.neuro.polymtl.ca wiki!
 
 ~~~
 # Clone repo and move to it
-git clone https://github.com/neuropoly/neuro.polymtl.ca.git
-cd neuro.polymtl.ca
+git clone git@github.com:neuropoly/intranet.neuro.polymtl.ca.git
+cd intranet.neuro.polymtl.ca
 
 # Install requirements
-pip install .[sphinx]
+pip install '.[sphinx]'
 
 # Build website
 make html
