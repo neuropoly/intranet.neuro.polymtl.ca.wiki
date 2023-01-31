@@ -31,4 +31,10 @@ Example:
 ```
 ~~~
 
+~~~
+```{warning}
+This is an example warning...
+```
+~~~
+
 All possible admonitions are listed at: TODO
